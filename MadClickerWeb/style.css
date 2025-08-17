@@ -1,0 +1,30 @@
+body {
+    background: #111;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+#click-button {
+    font-size: 24px;
+    padding: 20px 40px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+#click-power {
+    color: yellow;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.upgrade {
+    background: green;
+    margin: 5px auto;
+    padding: 10px;
+    width: 200px;
+    cursor: pointer;
+}
+.upgrade[data-type="auto"] {
+    background: blue;
+}

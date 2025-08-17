@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mad Clicker Ultimate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+    <h1>Mad Clicker Ultimate</h1>
+    <div id="score-container">
+        Score: <span id="score">0</span>
+    </div>
+    <button id="click-button">Click!</button>
+    <div id="click-power">+1</div>
+
+    <div id="upgrades">
+        <h2>Click Upgrades</h2>
+        <div class="upgrade" data-type="click" data-power="1" data-cost="10">Click +1 (Cost: 10)</div>
+        <div class="upgrade" data-type="click" data-power="5" data-cost="50">Click +5 (Cost: 50)</div>
+        <div class="upgrade" data-type="click" data-power="20" data-cost="200">Click +20 (Cost: 200)</div>
+
+        <h2>Auto Upgrades</h2>
+        <div class="upgrade" data-type="auto" data-power="1" data-cost="50">Auto +1/sec (Cost: 50)</div>
+        <div class="upgrade" data-type="auto" data-power="5" data-cost="200">Auto +5/sec (Cost: 200)</div>
+        <div class="upgrade" data-type="auto" data-power="20" data-cost="1000">Auto +20/sec (Cost: 1000)</div>
+    </div>
+</div>
+
+<audio id="click-sound" src="computer-mouse-click-352734.wav"></audio>
+<script src="script.js"></script>
+</body>
+</html>
